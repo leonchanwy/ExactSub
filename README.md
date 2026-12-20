@@ -1,5 +1,7 @@
 # ExactSub
 
+> ⚠️ **這個 repo 和 exactsub.streamlit.app 即將關閉。** 新版網站：https://subtitle.leonc.jp （程式在 [leonchanwy/subtitle](https://github.com/leonchanwy/subtitle)）。Streamlit 備用版的 ExactSub 在 [leonchanwy/SubtitleX](https://github.com/leonchanwy/SubtitleX)（https://subtitlex.streamlit.app）。
+
 AI-powered subtitle generator that combines **ElevenLabs Scribe** for precise character-level timestamps with **OpenAI LLMs** for intelligent sentence segmentation — producing accurately timed SRT subtitles from audio files.
 
 [English](#why-exactsub) | [中文](#中文說明)

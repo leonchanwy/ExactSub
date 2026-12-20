@@ -1035,6 +1035,11 @@ def generate_srt_string(srt_data, clean_text=True):
 # --- 5. Streamlit UI ---
 st.set_page_config(page_title="AI 字幕生成器 (ElevenLabs + OpenAI)", layout="wide")
 
+st.warning(
+    "⚠️ **ExactSub 這個網址即將關閉。** 請改用新版網站：[https://subtitle.leonc.jp](https://subtitle.leonc.jp)  \n"
+    "新版還沒有 ExactSub 的這段期間，可以到 [https://subtitlex.streamlit.app](https://subtitlex.streamlit.app) 左側選單的「ExactSub 精準字幕」使用同樣的功能。"
+)
+
 st.title("🎬 AI 字幕生成器 (Word-Level Timestamp)")
 st.markdown("結合 **ElevenLabs Scribe** 的精準時間戳記與 **OpenAI** 的語意斷句能力。")
 
